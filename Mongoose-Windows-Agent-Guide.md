@@ -52,3 +52,17 @@ by mongoose agent you can scan files with specific extensions the whole drivers 
 to use this function you can type -l {DRIVER} {STRING} {EXTENSION}
 
 ![](https://i.imgur.com/LmyF153.png)
+
+## Transfer File From Machine 
+
+mongoose agent allows you to  transfer any file into 0xsp web application Download center , tester is able to easily get any file into 0xsp web application to download it later on or store it on databases . 
+```
+agent.exe -t filename.zip API SecretKey
+```
+
+## Download files into Machine 
+
+mongoose agent allows you to download any file from web or direct link into target machine easily by typing 
+```
+agent.exe -d http://link/script.ps1 script.ps1
+```
