@@ -45,3 +45,10 @@ Mongoose agent allow you to start enumerating basic , helpful system information
 Mongoose will use two methods to check for current permission . one using icacls and other using builtin function to scan all system for possible write access permission . 
 
 ![](https://i.imgur.com/0Tz2tqZ.png)   
+
+## Find Specific Keyword on Whole Machine  
+
+by mongoose agent you can scan files with specific extensions the whole drivers by passing keyword you would like to pass. 
+to use this function you can type -l {DRIVER} {STRING} {EXTENSION}
+
+![](https://i.imgur.com/LmyF153.png)
