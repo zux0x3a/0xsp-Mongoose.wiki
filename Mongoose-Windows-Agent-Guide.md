@@ -40,6 +40,8 @@ Advanced File Search engine and indexing is built on Mongoose Agent ,  during Sc
 
 Mongoose agent allow you to start enumerating basic , helpful system information , active login sessions by typing **-i**
 
+![](https://i.imgur.com/AnBs3Nn.png)
+
 ## Access Check Enumeration techniques 
 
 Mongoose will use two methods to check for current permission . one using icacls and other using builtin function to scan all system for possible write access permission . 
