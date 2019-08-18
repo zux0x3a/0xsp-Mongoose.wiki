@@ -12,4 +12,10 @@ While first executing Mongoose will help you to detect if the target is vulnerab
 Retrieving user information for security purposes through mongoose by typing -u to start the task immediately.all information regarding roles , current permissions , enabled / disabled token privileges , net local users are included on this option . 
 ![](https://i.imgur.com/qsEPBLu.png)
 
+
+## Services Enumeration 
+
+Getting Active Services , and Drivers through executing agent with -s Parameter . Mongoose in all his calls depends on windows kernel API to retrieve these information. 
+
+![](https://i.imgur.com/bITKRnc.png)
  
