@@ -35,3 +35,13 @@ By Mongoose you will be able to get all information related to Network Operation
 Advanced File Search engine and indexing is built on Mongoose Agent ,  during Scanning the whole Server mongoose will be able to search for different file extensions at the same time by passing **-c** parameter . 
 
 ![](https://i.imgur.com/Tzgz7Q7.png) 
+
+## System information Enumeration 
+
+Mongoose agent allow you to start enumerating basic , helpful system information , active login sessions by typing **-i**
+
+## Access Check Enumeration techniques 
+
+Mongoose will use two methods to check for current permission . one using icacls and other using builtin function to scan all system for possible write access permission . 
+
+![](https://i.imgur.com/0Tz2tqZ.png)   
