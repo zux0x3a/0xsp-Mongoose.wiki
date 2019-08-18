@@ -1,0 +1,15 @@
+by using mongoose windows privilege escalation enumeration . you will discover so many features through enumeration process that's make it Helpful for your pentesting tasks . 
+
+## Banner information 
+
+While first executing Mongoose will help you to detect if the target is vulnerable to a common windows kernel exploit rotten potato . with system information and status of powershell Quickly . 
+
+![](https://i.imgur.com/zkyDLOn.png)
+
+
+## User information 
+
+Retrieving user information for security purposes through mongoose by typing -u to start the task immediately.all information regarding roles , current permissions , enabled / disabled token privileges , net local users are included on this option . 
+![](https://i.imgur.com/qsEPBLu.png)
+
+ 

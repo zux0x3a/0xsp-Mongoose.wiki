@@ -1,1 +1,0 @@
-detailed wiki about using a windows version of 0xsp mongoose , for privilege escalation enumeration purposes 
