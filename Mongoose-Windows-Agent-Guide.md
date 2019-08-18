@@ -32,6 +32,6 @@ By Mongoose you will be able to get all information related to Network Operation
 
 ## Potential Files 
 
-Advanced File Search engine and indexing is built on Mongoose Agent ,  during Scanning the whole Server mongoose will be able to search for different file extensions at the same time by passing ** -c ** parameter . 
+Advanced File Search engine and indexing is built on Mongoose Agent ,  during Scanning the whole Server mongoose will be able to search for different file extensions at the same time by passing **-c** parameter . 
 
 ![](https://i.imgur.com/Tzgz7Q7.png) 
