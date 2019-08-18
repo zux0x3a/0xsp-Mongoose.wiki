@@ -40,7 +40,7 @@ Advanced File Search engine and indexing is built on Mongoose Agent ,  during Sc
 
 Mongoose agent allow you to start enumerating basic , helpful system information , active login sessions by typing **-i**
 
-![](https://i.imgur.com/AnBs3Nn.png)
+![](https://i.imgur.com/mQSuYlD.png)
 
 ## Access Check Enumeration techniques 
 
