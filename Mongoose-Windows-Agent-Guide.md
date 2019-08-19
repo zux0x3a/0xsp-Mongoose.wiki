@@ -1,4 +1,5 @@
 by using mongoose windows privilege escalation enumeration toolkit . you will discover so many features through enumeration process that's make it Helpful for your pentesting tasks . 
+0xsp Mongoose is built using **Lazarus free Pascal** , source code has been released with related instructions for successful compilation.  
 with 0xsp Mongoose you can start two types of scans , one is **Solo** scan without exporting results into web application api 
 or **Advanced** scan to transfer these results into web application interface . 
 
