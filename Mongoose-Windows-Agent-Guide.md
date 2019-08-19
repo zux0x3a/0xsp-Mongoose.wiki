@@ -5,7 +5,7 @@ or **Advanced** scan to transfer these results into web application interface .
 
 ![](https://i.imgur.com/wWKCmA2.png)
 
-The usage of Advanced Scan is by typing **-o SITE -x SecretKey** With any Scan you perform .Mongoose then will export all output results into 0xsp web application . 
+The usage of Advanced Scan is by typing **-o SITEORIP -x SECRETKEY** With any Scan you perform .Mongoose then will export all output results into 0xsp web application . 
 
 ## Banner information 
 
