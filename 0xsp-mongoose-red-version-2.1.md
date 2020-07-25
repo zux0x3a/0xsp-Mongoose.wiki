@@ -14,9 +14,11 @@ remote port
 ### local network enumeration and share hunting 
 
 actually this feature give am accurate results in some tested environment, about sometimes firewalls will stop it from working, but it is very helpful to 
-retrieve information about local connected devices and available shares in AD or local network
+retrieve information about locally connected devices and available shares in AD or local network
 
 ```
 agent.exe -nds 
 ```
+
+
  
