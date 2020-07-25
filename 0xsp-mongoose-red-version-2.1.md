@@ -51,8 +51,8 @@ agent.exe -cmd -srvhost nodejsip -x password
 ```
 
 ### interactive plugin interface 
-
-ability to deploy agent plugins into 0xsp plugins online store, agent will communicate through interactive shell option into web application plugin store to deploy a required plugin into the operation system. 
+![](https://i.imgur.com/sNENG9s.png)
+ability to deploy agent plugins into 0xsp plugins online store, agent will communicate through interactive shell option into web application plugin store to deploy a required plugin into the operating system. 
 
 ```
 agent.exe -interactive 
