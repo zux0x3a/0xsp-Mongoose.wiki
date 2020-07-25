@@ -50,6 +50,20 @@ a feature of 0xsp mongoose red means for sending commands to and receiving outpu
 agent.exe -cmd -srvhost nodejsip -x password 
 ```
 
+### interactive plugin interface 
 
+ability to deploy agent plugins into 0xsp plugins online store, agent will communicate through interactive shell option into web application plugin store to deploy a required plugin into the operation system. 
+
+```
+agent.exe -interactive 
+[!] Starting interactive Console ...
+[+] available commands : fetch
+[*] plugins cli >
+fetch
+[*] set SRVRHOST
+192.168.80.111
+[+] Fetching plugins metadata
+
+```   
 
  
