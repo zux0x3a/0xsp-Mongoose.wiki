@@ -20,5 +20,20 @@ retrieve information about locally connected devices and available shares in AD 
 agent.exe -nds 
 ```
 
+### exploit detection enhancement 
+
+a new technique has been added into 0xsp mongoose red 2.1, which will able to detect newer vulnerabilities by communicating into windows update API to assure if there are missing patches.
+
+```
+agent.exe -e 
+[!] Loading exploit definitions inspection module
+[!] Loading exploit checking engine
+```
+also, you can port any results into node js application via the following command 
+```
+agent.exe -e -o nodejsip -x password 
+```
+
+
 
  
